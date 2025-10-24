@@ -2,6 +2,9 @@
 
 When bumping from version 2.27 to 2.28 of `@aws-lambda-powertools/logger`, ESM support was broken. This repository contains minimal repros for both versions to demonstrate the issue.
 
+> [!IMPORTANT]
+> This repository is a reproduce source for issue [#4677](https://github.com/aws-powertools/powertools-lambda-typescript/issues/4677) in the [aws-powertools/powertools-lambda-typescript](https://github.com/aws-powertools/powertools-lambda-typescript) GitHub repository. The ESM support regression was resolved in version [2.28.1](https://github.com/aws-powertools/powertools-lambda-typescript/releases/tag/v2.28.1) via [#4678](https://github.com/aws-powertools/powertools-lambda-typescript/pull/4678) 🥳
+
 ## ESM Supported in 2.27
 
 ```shell
